@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>macOS 与 iOS 安装教程 - 系统扩展与描述文件 | 久久加速器</title>
+<meta name="description" content="久久加速器 macOS 与 iOS 安装教程：Apple Silicon/Intel 选包、系统扩展授权与重启验证、TestFlight 安装流程、VPN 配置授权与 iCloud 私有中继冲突处理。">
+<meta name="keywords" content="久久加速器macOS安装,iOS安装,TestFlight,系统扩展,VPN描述文件">
+<meta name="author" content="久久加速器">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#7c3aed">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://jiujiujiasuqi.com.cn/install-mac.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jiujiujiasuqi.com.cn/install-mac.html">
+<link rel="alternate" hreflang="x-default" href="https://jiujiujiasuqi.com.cn/install-mac.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="久久加速器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="macOS 与 iOS 安装教程 - 系统扩展与描述文件">
+<meta property="og:description" content="久久加速器 macOS 与 iOS 安装教程：Apple Silicon/Intel 选包、系统扩展授权与重启验证、TestFlight 安装流程、VPN 配置授权与 iCloud 私有中继冲突处理。">
+<meta property="og:url" content="https://jiujiujiasuqi.com.cn/install-mac.html">
+<meta property="og:image" content="https://jiujiujiasuqi.com.cn/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="久久加速器 - 全平台线路一键直连">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="macOS 与 iOS 安装教程 - 系统扩展与描述文件">
+<meta name="twitter:description" content="久久加速器 macOS 与 iOS 安装教程：Apple Silicon/Intel 选包、系统扩展授权与重启验证、TestFlight 安装流程、VPN 配置授权与 iCloud 私有中继冲突处理。">
+<meta name="twitter:image" content="https://jiujiujiasuqi.com.cn/assets/og-cover.png">
+<meta property="article:modified_time" content="2026-11-30">
+<meta name="dateModified" content="2026-11-30">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="preload" href="assets/style.css" as="style">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://jiujiujiasuqi.com.cn/#website","url":"https://jiujiujiasuqi.com.cn/","name":"久久加速器","alternateName":["99加速器","久久加速器官网","99 ACCELERATOR"],"description":"久久加速器（99加速器）中文站，提供全平台客户端下载、线路测速、使用教程与故障排查。","inLanguage":"zh-CN","publisher":{"@id":"https://jiujiujiasuqi.com.cn/#org"}},{"@type":"Organization","@id":"https://jiujiujiasuqi.com.cn/#org","name":"久久加速器","url":"https://jiujiujiasuqi.com.cn/","logo":{"@type":"ImageObject","url":"https://jiujiujiasuqi.com.cn/assets/logo-512.png","width":512,"height":512},"contactPoint":{"@type":"ContactPoint","contactType":"technical support","email":"support@jiujiujiasuqi.com.cn","availableLanguage":["zh-CN"]}},{"@type":"BreadcrumbList","@id":"https://jiujiujiasuqi.com.cn/install-mac.html#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jiujiujiasuqi.com.cn/index.html"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://jiujiujiasuqi.com.cn/guide.html"},{"@type":"ListItem","position":3,"name":"macOS / iOS","item":"https://jiujiujiasuqi.com.cn/install-mac.html"}]},{"@type":"TechArticle","@id":"https://jiujiujiasuqi.com.cn/install-mac.html#webpage","url":"https://jiujiujiasuqi.com.cn/install-mac.html","inLanguage":"zh-CN","isPartOf":{"@id":"https://jiujiujiasuqi.com.cn/#website"},"about":{"@id":"https://jiujiujiasuqi.com.cn/#org"}}]}</script>
+</head>
+<body class="page-install-mac">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">久</span>
+      <span>久久加速器<small>99 ACCELERATOR</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="展开导航">☰</button>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="features.html">功能特性</a>
+        <a href="speed.html">线路测速</a>
+        <a href="platforms.html">支持平台</a>
+        <a href="download.html">下载中心</a>
+        <a href="guide.html">使用教程</a>
+        <a href="faq.html">常见问题</a>
+        <a href="about.html">关于我们</a>
+        <a class="nav-cta" href="download.html">免费试用</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="面包屑">
+  <div class="wrap"><ol>
+    <li><a href="index.html">首页</a></li>
+    <li><a href="guide.html">使用教程</a></li>
+    <li aria-current="page">macOS / iOS</li>
+  </ol></div>
+</nav>
+<section class="page-head">
+  <div class="wrap">
+    <h1>macOS 与 iOS 安装教程</h1>
+    <p class="lead">久久加速器 macOS 与 iOS 安装教程：Apple Silicon/Intel 选包、系统扩展授权与重启验证、TestFlight 安装流程、VPN 配置授权与 iCloud 私有中继冲突处理。…</p>
+      <div class="meta-row"><span>双平台</span><span>含系统扩展检查</span></div>
+  </div>
+</section>
+<div class="wrap layout">
+  <article class="prose" id="main">
+
+<div class="wrap">      <aside class="ad ad-banner ad-slot ad-in-flow" aria-label="广告">
+        <a href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="banner-top-install-mac">
+          <img src="assets/ad-banner.png" alt="Clash 机场推荐广告" width="336" height="168" loading="lazy" decoding="async">
+          <span class="ad-copy"><b>Clash 机场推荐</b><span>IEPL 专线 · 晚高峰不掉速 · 全平台客户端</span></span>
+          <span class="ad-go">查看详情</span>
+        </a>
+      </aside></div>
+        <h2 id="mac">macOS 安装</h2>
+        <ol>
+          <li>下载对应架构的 dmg（Apple Silicon 选 arm64）。</li>
+          <li>拖入「应用程序」文件夹，首次打开若提示「无法验证开发者」，右键 → 打开。</li>
+          <li>系统设置 → 隐私与安全性 → 允许来自开发者的系统扩展，然后重启客户端。</li>
+        </ol>
+        <pre><code># 确认系统扩展已加载
+systemextensionsctl list
+# 确认 TUN 接口
+ifconfig | grep utun</code></pre>
+        <aside class="ad ad-slot ad-in-flow" aria-label="广告">
+          <div class="ad-inline">
+            <img src="assets/ad-inline.png" alt="Clash 机场推荐广告" width="760" height="300" loading="lazy" decoding="async">
+            <div>
+              <b>Clash 机场推荐</b>
+              <p>新用户可先试用，按需付费，支持 Clash / Sing-box 订阅，中文工单响应。</p>
+              <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="inline-inline-install-mac">前往了解 →</a>
+            </div>
+          </div>
+        </aside>
+        <h2 id="ios">iOS 安装</h2>
+        <ol>
+          <li>通过 TestFlight 邀请链接安装，或在海外 Apple ID 下的 App Store 搜索安装。</li>
+          <li>首次打开会请求添加 VPN 配置，点击允许并输入设备密码。</li>
+          <li>回到客户端点击连接，状态栏出现 VPN 图标即成功。</li>
+        </ol>
+        <h2 id="common">常见问题</h2>
+        <ul>
+          <li><strong>系统扩展未加载</strong>：确认已在隐私与安全性中允许，并重启客户端而非仅关闭窗口。</li>
+          <li><strong>iOS TestFlight 名额已满</strong>：等待下一轮放号，或改用其它平台。</li>
+          <li><strong>iOS 上部分应用不生效</strong>：系统级 VPN 对所有应用生效，但 iCloud 私有中继会与 VPN 冲突，需要关闭。</li>
+        </ul>
+  </article>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">久</span> 久久加速器</div>
+        <p class="footer-note">面向中文用户的跨境网络加速技术站点：讲清链路原理，给出可复现的测速与排查方法，不做无法兑现的速度承诺。</p>
+      </div>
+        <div>
+          <h3>产品</h3>
+          <ul>
+          <li><a href="features.html">功能特性</a></li>
+          <li><a href="speed.html">线路与测速</a></li>
+          <li><a href="platforms.html">支持平台</a></li>
+          <li><a href="pricing.html">套餐与计费</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>下载与教程</h3>
+          <ul>
+          <li><a href="download.html">全平台下载</a></li>
+          <li><a href="install-windows.html">Windows 教程</a></li>
+          <li><a href="install-android.html">Android 教程</a></li>
+          <li><a href="install-mac.html">macOS / iOS 教程</a></li>
+          <li><a href="router.html">路由器部署</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>支持</h3>
+          <ul>
+          <li><a href="faq.html">常见问题</a></li>
+          <li><a href="troubleshooting.html">故障排查</a></li>
+          <li><a href="compare.html">方案对比</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久加速器（jiujiujiasuqi.com.cn）· 本站含广告内容，广告位均已标注「广告」</span>
+      <span><a href="privacy.html">隐私政策</a> · <a href="terms.html">服务条款</a> · <a href="about.html#ads">广告说明</a> · <a href="contact.html">联系支持</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="返回顶部">↑</button>
+  <!-- ============ 全站弹窗广告：每次打开页面 / 每次刷新都会弹出（无任何记忆） ============ -->
+  <div class="popup-overlay" id="popup-overlay" hidden aria-hidden="true">
+    <div class="popup-content" role="document">
+      <button class="popup-close" type="button" aria-label="关闭广告">×</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-main">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="assets/ad-popup.png"
+               onerror="this.onerror=null;this.src='https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png';"
+               alt="Clash 机场推荐广告" width="900" height="1120" decoding="async" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-btn" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+      <p class="popup-foot">按 <kbd>Esc</kbd> 或点击空白处关闭 · <a href="about.html#ads">广告说明</a></p>
+    </div>
+  </div>
+</body>
+</html>

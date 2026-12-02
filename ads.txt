@@ -1,0 +1,3 @@
+# ads.txt — 广告位声明（示例模板，发布前替换为真实广告主域名与 ID）
+# 本站合作广告位为第三方推介链接，无程序化广告交易
+placeholder.example, 0, RESELLER

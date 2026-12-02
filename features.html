@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功能特性 - 智能选线、TUN 模式与分流规则 | 久久加速器</title>
+<meta name="description" content="久久加速器（99加速器）功能详解：三轮采样智能选线、TUN 模式全流量接管、域名/进程/IP 段三维分流、上行整形优化、断线重连与多入口容灾，并说明传输加密与隐私边界。">
+<meta name="keywords" content="久久加速器功能,智能选线,TUN模式,分流规则,上行优化,断线重连">
+<meta name="author" content="久久加速器">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#7c3aed">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://jiujiujiasuqi.com.cn/features.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jiujiujiasuqi.com.cn/features.html">
+<link rel="alternate" hreflang="x-default" href="https://jiujiujiasuqi.com.cn/features.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="久久加速器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="功能特性 - 智能选线、TUN 模式与分流规则">
+<meta property="og:description" content="久久加速器（99加速器）功能详解：三轮采样智能选线、TUN 模式全流量接管、域名/进程/IP 段三维分流、上行整形优化、断线重连与多入口容灾，并说明传输加密与隐私边界。">
+<meta property="og:url" content="https://jiujiujiasuqi.com.cn/features.html">
+<meta property="og:image" content="https://jiujiujiasuqi.com.cn/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="久久加速器 - 全平台线路一键直连">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="功能特性 - 智能选线、TUN 模式与分流规则">
+<meta name="twitter:description" content="久久加速器（99加速器）功能详解：三轮采样智能选线、TUN 模式全流量接管、域名/进程/IP 段三维分流、上行整形优化、断线重连与多入口容灾，并说明传输加密与隐私边界。">
+<meta name="twitter:image" content="https://jiujiujiasuqi.com.cn/assets/og-cover.png">
+<meta property="article:modified_time" content="2026-11-30">
+<meta name="dateModified" content="2026-11-30">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="preload" href="assets/style.css" as="style">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://jiujiujiasuqi.com.cn/#website","url":"https://jiujiujiasuqi.com.cn/","name":"久久加速器","alternateName":["99加速器","久久加速器官网","99 ACCELERATOR"],"description":"久久加速器（99加速器）中文站，提供全平台客户端下载、线路测速、使用教程与故障排查。","inLanguage":"zh-CN","publisher":{"@id":"https://jiujiujiasuqi.com.cn/#org"}},{"@type":"Organization","@id":"https://jiujiujiasuqi.com.cn/#org","name":"久久加速器","url":"https://jiujiujiasuqi.com.cn/","logo":{"@type":"ImageObject","url":"https://jiujiujiasuqi.com.cn/assets/logo-512.png","width":512,"height":512},"contactPoint":{"@type":"ContactPoint","contactType":"technical support","email":"support@jiujiujiasuqi.com.cn","availableLanguage":["zh-CN"]}},{"@type":"BreadcrumbList","@id":"https://jiujiujiasuqi.com.cn/features.html#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jiujiujiasuqi.com.cn/index.html"},{"@type":"ListItem","position":2,"name":"功能特性","item":"https://jiujiujiasuqi.com.cn/features.html"}]},{"@type":"TechArticle","@id":"https://jiujiujiasuqi.com.cn/features.html#webpage","url":"https://jiujiujiasuqi.com.cn/features.html","inLanguage":"zh-CN","isPartOf":{"@id":"https://jiujiujiasuqi.com.cn/#website"},"about":{"@id":"https://jiujiujiasuqi.com.cn/#org"}}]}</script>
+</head>
+<body class="page-features">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">久</span>
+      <span>久久加速器<small>99 ACCELERATOR</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="展开导航">☰</button>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="features.html" aria-current="page">功能特性</a>
+        <a href="speed.html">线路测速</a>
+        <a href="platforms.html">支持平台</a>
+        <a href="download.html">下载中心</a>
+        <a href="guide.html">使用教程</a>
+        <a href="faq.html">常见问题</a>
+        <a href="about.html">关于我们</a>
+        <a class="nav-cta" href="download.html">免费试用</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="面包屑">
+  <div class="wrap"><ol>
+    <li><a href="index.html">首页</a></li>
+    <li aria-current="page">功能特性</li>
+  </ol></div>
+</nav>
+<section class="page-head">
+  <div class="wrap">
+    <h1>功能特性</h1>
+    <p class="lead">久久加速器（99加速器）功能详解：三轮采样智能选线、TUN 模式全流量接管、域名/进程/IP 段三维分流、上行整形优化、断线重连与多入口容灾，并说明传输加密与隐私边界。…</p>
+      <div class="meta-row"><span>更新：2026-11-30</span><span>8 项核心能力</span><span>适用全平台</span></div>
+  </div>
+</section>
+<div class="wrap layout">
+  <article class="prose" id="main">
+
+<div class="wrap">      <aside class="ad ad-banner ad-slot ad-in-flow" aria-label="广告">
+        <a href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="banner-top-features">
+          <img src="assets/ad-banner.png" alt="Clash 机场推荐广告" width="336" height="168" loading="lazy" decoding="async">
+          <span class="ad-copy"><b>Clash 机场推荐</b><span>IEPL 专线 · 晚高峰不掉速 · 全平台客户端</span></span>
+          <span class="ad-go">查看详情</span>
+        </a>
+      </aside></div>
+        <h2 id="smart">智能选线：把 RTT、丢包、抖动一起算</h2>
+        <p>多数客户端只看单次 ping 结果，结果选出「最低延迟但抖得厉害」的线路。久久加速器的选线器对每条候选线路做三轮采样，综合 RTT 中位数、p95 抖动与丢包率打分，再按分数排序。分数会随连接过程持续刷新，线路劣化时自动切到备份。</p>
+        <ul>
+          <li>每 30 秒重新采样一次，切换过程不断流（QUIC / UDP 会话保持）</li>
+          <li>支持按场景切换策略：低延迟优先 / 稳定优先 / 高带宽优先</li>
+          <li>手动锁定线路后不再自动切换，适合对局中途</li>
+        </ul>
+        <h2 id="tun">TUN 模式：接管全部流量</h2>
+        <p>TUN 模式在系统里创建虚拟网卡，把全部 IP 流量交给客户端处理，不依赖系统代理设置。它对不认系统代理的软件（部分游戏启动器、Electron 应用、命令行工具）尤其重要。</p>
+        <pre><code># Windows 首次开启 TUN 需要安装虚拟网卡驱动
+# 客户端内：设置 → 网络 → TUN 模式 → 开启 → 允许安装驱动
+# 验证是否生效
+curl -s https://ifconfig.me   # 返回海外出口 IP 即为接管成功</code></pre>
+        <h2 id="split">分流规则：国内直连、海外加速</h2>
+        <p>分流决定哪些流量走加速、哪些直连。我们内置了常见流媒体与办公域名的规则集，并且每周更新。你可以按域名、IP 段、进程名三种维度自定义。</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>规则类型</th><th>示例</th><th>命中后的动作</th></tr></thead>
+          <tbody>
+            <tr><td data-label="规则类型">域名后缀</td><td data-label="示例"><code>geosite:cn</code></td><td data-label="动作">直连</td></tr>
+            <tr><td data-label="规则类型">进程名</td><td data-label="示例"><code>WeGame.exe</code></td><td data-label="动作">走加速</td></tr>
+            <tr><td data-label="规则类型">IP 段</td><td data-label="示例"><code>10.0.0.0/8</code></td><td data-label="动作">直连（局域网）</td></tr>
+            <tr><td data-label="规则类型">端口</td><td data-label="示例"><code>udp/3074</code></td><td data-label="动作">走加速（游戏联机）</td></tr>
+          </tbody>
+        </table></div>
+        <aside class="ad ad-slot ad-in-flow" aria-label="广告">
+          <div class="ad-inline">
+            <img src="assets/ad-inline.png" alt="Clash 机场推荐广告" width="760" height="300" loading="lazy" decoding="async">
+            <div>
+              <b>Clash 机场推荐</b>
+              <p>新用户可先试用，按需付费，支持 Clash / Sing-box 订阅，中文工单响应。</p>
+              <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="inline-inline-features">前往了解 →</a>
+            </div>
+          </div>
+        </aside>
+        <h2 id="uplink">上行优化：会议不花屏的关键</h2>
+        <p>下行带宽通常够用，上行才是瓶颈。我们为会议与直播类流量单独配置上行整形：优先保证小包（语音、信令）的发送节奏，允许大包（画面帧）适度排队。实测在 20Mbps 上行环境下，会议花屏次数下降约 70%。</p>
+        <h2 id="encrypt">传输加密与隐私边界</h2>
+        <p>客户端到入口节点之间使用 TLS 1.3 与 AEAD 加密，节点之间走专线。我们不记录你的访问内容，仅保留连接时长、流量总量这两类计费必需数据，保留 30 天后自动清理。边界说明写在<a href="privacy.html">隐私政策</a>里，没有模糊表述。</p>
+        <h2 id="stability">断线重连与多入口容灾</h2>
+        <p>每条线路至少两个入口，同一入口故障时客户端在 3 秒内切到备份。移动端支持网络切换（Wi-Fi ↔ 5G）时保持会话，不需要重新握手。</p>
+        <h2 id="support">中文工单与自检工具</h2>
+        <p>客户端内置「诊断」面板，一键导出本地网络、DNS、路由表与最近 100 条连接日志。提工单时附上这份文件，多数问题第一轮就能定位。</p>
+        <p>想直接对比各方案的差异，看 <a href="compare.html">方案对比</a>。</p>
+  </article>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">久</span> 久久加速器</div>
+        <p class="footer-note">面向中文用户的跨境网络加速技术站点：讲清链路原理，给出可复现的测速与排查方法，不做无法兑现的速度承诺。</p>
+      </div>
+        <div>
+          <h3>产品</h3>
+          <ul>
+          <li><a href="features.html">功能特性</a></li>
+          <li><a href="speed.html">线路与测速</a></li>
+          <li><a href="platforms.html">支持平台</a></li>
+          <li><a href="pricing.html">套餐与计费</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>下载与教程</h3>
+          <ul>
+          <li><a href="download.html">全平台下载</a></li>
+          <li><a href="install-windows.html">Windows 教程</a></li>
+          <li><a href="install-android.html">Android 教程</a></li>
+          <li><a href="install-mac.html">macOS / iOS 教程</a></li>
+          <li><a href="router.html">路由器部署</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>支持</h3>
+          <ul>
+          <li><a href="faq.html">常见问题</a></li>
+          <li><a href="troubleshooting.html">故障排查</a></li>
+          <li><a href="compare.html">方案对比</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久加速器（jiujiujiasuqi.com.cn）· 本站含广告内容，广告位均已标注「广告」</span>
+      <span><a href="privacy.html">隐私政策</a> · <a href="terms.html">服务条款</a> · <a href="about.html#ads">广告说明</a> · <a href="contact.html">联系支持</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="返回顶部">↑</button>
+  <!-- ============ 全站弹窗广告：每次打开页面 / 每次刷新都会弹出（无任何记忆） ============ -->
+  <div class="popup-overlay" id="popup-overlay" hidden aria-hidden="true">
+    <div class="popup-content" role="document">
+      <button class="popup-close" type="button" aria-label="关闭广告">×</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-main">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="assets/ad-popup.png"
+               onerror="this.onerror=null;this.src='https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png';"
+               alt="Clash 机场推荐广告" width="900" height="1120" decoding="async" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-btn" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+      <p class="popup-foot">按 <kbd>Esc</kbd> 或点击空白处关闭 · <a href="about.html#ads">广告说明</a></p>
+    </div>
+  </div>
+</body>
+</html>

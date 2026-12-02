@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>线路测速 - 延迟、抖动与丢包怎么看 | 久久加速器</title>
+<meta name="description" content="久久加速器线路测速指南：讲清 RTT、抖动、丢包率与持续吞吐四项指标，提供在线演示测速面板与 ping/mtr/curl 自测命令，并给出 42 条在线线路的分布说明。">
+<meta name="keywords" content="久久加速器测速,线路延迟,抖动,丢包率,测速方法">
+<meta name="author" content="久久加速器">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#7c3aed">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://jiujiujiasuqi.com.cn/speed.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jiujiujiasuqi.com.cn/speed.html">
+<link rel="alternate" hreflang="x-default" href="https://jiujiujiasuqi.com.cn/speed.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="久久加速器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="线路测速 - 延迟、抖动与丢包怎么看">
+<meta property="og:description" content="久久加速器线路测速指南：讲清 RTT、抖动、丢包率与持续吞吐四项指标，提供在线演示测速面板与 ping/mtr/curl 自测命令，并给出 42 条在线线路的分布说明。">
+<meta property="og:url" content="https://jiujiujiasuqi.com.cn/speed.html">
+<meta property="og:image" content="https://jiujiujiasuqi.com.cn/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="久久加速器 - 全平台线路一键直连">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="线路测速 - 延迟、抖动与丢包怎么看">
+<meta name="twitter:description" content="久久加速器线路测速指南：讲清 RTT、抖动、丢包率与持续吞吐四项指标，提供在线演示测速面板与 ping/mtr/curl 自测命令，并给出 42 条在线线路的分布说明。">
+<meta name="twitter:image" content="https://jiujiujiasuqi.com.cn/assets/og-cover.png">
+<meta property="article:modified_time" content="2026-11-30">
+<meta name="dateModified" content="2026-11-30">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="preload" href="assets/style.css" as="style">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://jiujiujiasuqi.com.cn/#website","url":"https://jiujiujiasuqi.com.cn/","name":"久久加速器","alternateName":["99加速器","久久加速器官网","99 ACCELERATOR"],"description":"久久加速器（99加速器）中文站，提供全平台客户端下载、线路测速、使用教程与故障排查。","inLanguage":"zh-CN","publisher":{"@id":"https://jiujiujiasuqi.com.cn/#org"}},{"@type":"Organization","@id":"https://jiujiujiasuqi.com.cn/#org","name":"久久加速器","url":"https://jiujiujiasuqi.com.cn/","logo":{"@type":"ImageObject","url":"https://jiujiujiasuqi.com.cn/assets/logo-512.png","width":512,"height":512},"contactPoint":{"@type":"ContactPoint","contactType":"technical support","email":"support@jiujiujiasuqi.com.cn","availableLanguage":["zh-CN"]}},{"@type":"BreadcrumbList","@id":"https://jiujiujiasuqi.com.cn/speed.html#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jiujiujiasuqi.com.cn/index.html"},{"@type":"ListItem","position":2,"name":"线路测速","item":"https://jiujiujiasuqi.com.cn/speed.html"}]},{"@type":"TechArticle","@id":"https://jiujiujiasuqi.com.cn/speed.html#webpage","url":"https://jiujiujiasuqi.com.cn/speed.html","inLanguage":"zh-CN","isPartOf":{"@id":"https://jiujiujiasuqi.com.cn/#website"},"about":{"@id":"https://jiujiujiasuqi.com.cn/#org"}}]}</script>
+</head>
+<body class="page-speed">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">久</span>
+      <span>久久加速器<small>99 ACCELERATOR</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="展开导航">☰</button>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="features.html">功能特性</a>
+        <a href="speed.html" aria-current="page">线路测速</a>
+        <a href="platforms.html">支持平台</a>
+        <a href="download.html">下载中心</a>
+        <a href="guide.html">使用教程</a>
+        <a href="faq.html">常见问题</a>
+        <a href="about.html">关于我们</a>
+        <a class="nav-cta" href="download.html">免费试用</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="面包屑">
+  <div class="wrap"><ol>
+    <li><a href="index.html">首页</a></li>
+    <li aria-current="page">线路测速</li>
+  </ol></div>
+</nav>
+<section class="page-head">
+  <div class="wrap">
+    <h1>线路测速</h1>
+    <p class="lead">久久加速器线路测速指南：讲清 RTT、抖动、丢包率与持续吞吐四项指标，提供在线演示测速面板与 ping/mtr/curl 自测命令，并给出 42 条在线线路的分布说明。…</p>
+      <div class="meta-row"><span>42 条在线线路</span><span>18 条 IEPL 专线</span><span>示例数据可复现</span></div>
+  </div>
+</section>
+<div class="wrap layout">
+  <article class="prose" id="main">
+
+<div class="wrap">      <aside class="ad ad-banner ad-slot ad-in-flow" aria-label="广告">
+        <a href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="banner-top-speed">
+          <img src="assets/ad-banner.png" alt="Clash 机场推荐广告" width="336" height="168" loading="lazy" decoding="async">
+          <span class="ad-copy"><b>Clash 机场推荐</b><span>IEPL 专线 · 晚高峰不掉速 · 全平台客户端</span></span>
+          <span class="ad-go">查看详情</span>
+        </a>
+      </aside></div>
+        <h2 id="metrics">测速到底测什么</h2>
+        <p>测速软件给出的「带宽」只是故事的一部分。跨境场景下，真正影响体感的是四项指标：</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>指标</th><th>含义</th><th>参考范围</th><th>影响</th></tr></thead>
+          <tbody>
+            <tr><td data-label="指标">RTT</td><td data-label="含义">往返时延</td><td data-label="范围">东京 30–60ms</td><td data-label="影响">操作反馈速度</td></tr>
+            <tr><td data-label="指标">Jitter</td><td data-label="含义">时延抖动</td><td data-label="范围">&lt; 10ms</td><td data-label="影响">语音/对局是否卡顿</td></tr>
+            <tr><td data-label="指标">丢包率</td><td data-label="含义">丢包比例</td><td data-label="范围">&lt; 1%</td><td data-label="影响">回拉、花屏、重传</td></tr>
+            <tr><td data-label="指标">吞吐</td><td data-label="含义">持续速率</td><td data-label="范围">4K 需 &gt; 25Mbps</td><td data-label="影响">视频清晰度与缓冲</td></tr>
+          </tbody>
+        </table></div>
+        <h2 id="demo">在线演示测速</h2>
+        <p>下面的按钮只是演示动画，用来说明客户端测速面板的读数方式。真实测速请在客户端内进行，数据来自实际节点。</p>
+        <p><button class="btn btn-primary" type="button" id="speed-start">开始演示测速</button>
+           <span id="speed-result" class="ad-label" role="status" aria-live="polite"></span></p>
+        <ul class="card-list">
+          <li><span>东京 IEPL 01</span><b class="bar-v">—</b></li>
+          <li><span>大阪 IEPL 02</span><b class="bar-v">—</b></li>
+          <li><span>新加坡 专线</span><b class="bar-v">—</b></li>
+        </ul>
+        <h2 id="howto">自己动手做一次可信的测速</h2>
+        <ol>
+          <li>关闭其它占用带宽的程序（网盘同步、系统更新、后台下载）。</li>
+          <li>分别在连接前与连接后各测三次，取中位数，避免被单次尖峰误导。</li>
+          <li>用 <code>ping -t</code> 跑 60 个包看抖动与丢包，而不是只看一次结果。</li>
+          <li>晚高峰（20:00–22:00）再测一次，这个时段的数据最有参考价值。</li>
+        </ol>
+        <pre><code># Windows：连续 60 个包统计
+ping -n 60 节点域名
+
+# macOS / Linux：用 mtr 看逐跳丢包
+mtr -rwzc 60 节点域名
+
+# 持续吞吐测试（避免多线程峰值误导）
+curl -o /dev/null --limit-rate 30M http://speedtest-target/1G.bin</code></pre>
+        <aside class="ad ad-slot ad-in-flow" aria-label="广告">
+          <div class="ad-inline">
+            <img src="assets/ad-inline.png" alt="Clash 机场推荐广告" width="760" height="300" loading="lazy" decoding="async">
+            <div>
+              <b>Clash 机场推荐</b>
+              <p>新用户可先试用，按需付费，支持 Clash / Sing-box 订阅，中文工单响应。</p>
+              <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="inline-inline-speed">前往了解 →</a>
+            </div>
+          </div>
+        </aside>
+        <h2 id="nodes">线路分布</h2>
+        <p>当前在线线路覆盖亚太、北美、欧洲三大区域，共 42 条，其中 18 条为 IEPL 专线。线路池每周扩容，下线线路 30 分钟内从客户端列表移除。</p>
+        <img src="assets/shot-nodes.png" alt="久久加速器线路面板示例：按延迟与丢包排序的节点列表" width="1000" height="640" loading="lazy" decoding="async">
+        <h2 id="read">怎么读这些数字</h2>
+        <p>看到 <strong>38ms / 6ms / 0.3%</strong> 这样的组合，说明这条线路适合对局：延迟低、抖动小、丢包极低。如果是 <strong>120ms / 45ms / 3%</strong>，说明链路拥塞严重，适合浏览网页但不适合实时交互。</p>
+        <p>测速结果异常时，先看<a href="troubleshooting.html">故障排查</a>。</p>
+  </article>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">久</span> 久久加速器</div>
+        <p class="footer-note">面向中文用户的跨境网络加速技术站点：讲清链路原理，给出可复现的测速与排查方法，不做无法兑现的速度承诺。</p>
+      </div>
+        <div>
+          <h3>产品</h3>
+          <ul>
+          <li><a href="features.html">功能特性</a></li>
+          <li><a href="speed.html">线路与测速</a></li>
+          <li><a href="platforms.html">支持平台</a></li>
+          <li><a href="pricing.html">套餐与计费</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>下载与教程</h3>
+          <ul>
+          <li><a href="download.html">全平台下载</a></li>
+          <li><a href="install-windows.html">Windows 教程</a></li>
+          <li><a href="install-android.html">Android 教程</a></li>
+          <li><a href="install-mac.html">macOS / iOS 教程</a></li>
+          <li><a href="router.html">路由器部署</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>支持</h3>
+          <ul>
+          <li><a href="faq.html">常见问题</a></li>
+          <li><a href="troubleshooting.html">故障排查</a></li>
+          <li><a href="compare.html">方案对比</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久加速器（jiujiujiasuqi.com.cn）· 本站含广告内容，广告位均已标注「广告」</span>
+      <span><a href="privacy.html">隐私政策</a> · <a href="terms.html">服务条款</a> · <a href="about.html#ads">广告说明</a> · <a href="contact.html">联系支持</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="返回顶部">↑</button>
+  <!-- ============ 全站弹窗广告：每次打开页面 / 每次刷新都会弹出（无任何记忆） ============ -->
+  <div class="popup-overlay" id="popup-overlay" hidden aria-hidden="true">
+    <div class="popup-content" role="document">
+      <button class="popup-close" type="button" aria-label="关闭广告">×</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-main">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="assets/ad-popup.png"
+               onerror="this.onerror=null;this.src='https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png';"
+               alt="Clash 机场推荐广告" width="900" height="1120" decoding="async" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-btn" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+      <p class="popup-foot">按 <kbd>Esc</kbd> 或点击空白处关闭 · <a href="about.html#ads">广告说明</a></p>
+    </div>
+  </div>
+</body>
+</html>

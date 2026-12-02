@@ -1,0 +1,25 @@
+# robots.txt for jiujiujiasuqi.com.cn
+# 允许全部抓取；弹窗广告不影响正文抓取（正文先于脚本输出，脚本 defer 加载）
+
+User-agent: *
+Allow: /
+Disallow: /*?from=
+Disallow: /*?utm_
+
+# 图片与静态资源
+User-agent: Bytespider
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
+
+User-agent: Googlebot
+Allow: /
+Allow: /assets/
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://jiujiujiasuqi.com.cn/sitemap.xml
+Host: jiujiujiasuqi.com.cn
